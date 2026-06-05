@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#landscape {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+.heading-block {
+  background: #083b61;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  padding-bottom: 40px; /* space for dots */
+}
+.prev,
+.next {
+    position: absolute;
+    top: 37%;
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.prev:hover,
+.next:hover {
+    background: rgba(0, 0, 0, 0.6);
+}
+.heading-block{
+    background: #083b61;
+
+}
+.heading-block {
+  display: flex;
+  align-items: flex-start;
+}
+
+.container {
+    background: #083b61;
+  color: white;
+  flex: 1;
+  width: 300px;
+  height: 200px;
+  margin: 30px 5px;
+  margin-left: 10px;
+}
+
+.container h6 {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.container h3 {
+  font-weight: 400;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.container p {
+  max-width: 700px;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.container button {
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  font-weight: 600;
+}
+.container button:first-child {
+  background: white;
+  color: black;
+}
+
+.container button:last-child {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+.container-2 {
+  padding: 50px;
+}
+
+.container-2 h4 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 100;
+  margin-bottom: 40px;
+}
+.container-2 {
+  padding: 50px;
+}
+
+.container-2 h4 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Product Grid */
+.header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Product Card */
+.box {
+  border: 1px solid #ddd;
+  /* overflow: hidden; */
+  background: white;
+  /* transition: transform 0.3s ease; */
+}
+
+
+
+/* Product Image */
+.box img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card Content */
+.box > div {
+  padding: 15px;
+    background: #5b9f4e;
+}
+
+/* Brand Name */
+.box > div > p {
+  font-size: 12px;
+  color:white;
+  margin-bottom: 8px;
+}
+
+/* Product Info Row */
+.box > div > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background-color: white;
+  width: 10px;
+  height: 10px;
+}
+
+/* Product Title */
+.box > div > div p:first-child {
+  font-size: 13px;
+  font-weight: 400;
+  color: white;
+
+}
+
+/* Current Price */
+.box > div > div p:nth-child(2) {
+  font-size: 14px;
+  font-weight: bold;
+  margin-left: 95px;
+  color: white;
+}
+
+/* Original Price */
+.box > div > div p:last-child {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+}
+/* Mobile Devices */
+@media (max-width: 768px) {
+
+  /* Hero Image */
+  #landscape {
+    height: 250px;
+  }
+
+  /* Slider Buttons */
+  .prev,
+  .next {
+    top: 20%;
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+
+  /* Hero Section */
+  .heading-block {
+    flex-direction: column;
+  }
+
+  .container {
+    width: 100%;
+    height: auto;
+    margin: 10px 0;
+    padding: 20px;
+  }
+
+  .container h3 {
+    font-size: 24px;
+  }
+
+  .container p {
+    font-size: 12px;
+  }
+
+  /* Buttons */
+  .container button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  /* Product Section */
+  .container-2 {
+    padding: 20px;
+  }
+
+  .container-2 h4 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  /* Product Grid */
+  .header {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* Product Image */
+  .box img {
+    height: 180px;
+  }
+
+  /* Card Content */
+  .box > div {
+    padding: 10px;
+  }
+
+  .box > div > p {
+    font-size: 10px;
+  }
+
+  .box > div > div p:first-child {
+    font-size: 12px;
+  }
+
+  .box > div > div p:nth-child(2) {
+    margin-left: 0;
+    font-size: 12px;
+  }
+
+  .box > div > div p:last-child {
+    font-size: 12px;
+  }
+}
